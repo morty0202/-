@@ -1,0 +1,6 @@
+{
+  "name": "Class 261 Voting Hub",
+  "description": "A futuristic weekly voting and leaderboard platform for Class 261 with advanced AI insights, medal showcases, and anonymous voting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
